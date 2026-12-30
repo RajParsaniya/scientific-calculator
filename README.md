@@ -18,7 +18,7 @@ A responsive, browser-based scientific calculator built with HTML, CSS, and Java
 ## Tech Stack
 
 - HTML5
-- CSS3 with custom properties
+- CSS3
 - Vanilla JavaScript
 - Poppins font styling
 
