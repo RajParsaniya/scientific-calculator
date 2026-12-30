@@ -69,7 +69,7 @@ function sqrtFunction() {
 	document.calc.txt.value = Math.sqrt(document.calc.txt.value);
 }
 
-function squreFunction() {
+function squareFunction() {
 	document.calc.txt.value = eval(document.calc.txt.value * document.calc.txt.value);
 }
 
