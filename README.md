@@ -40,7 +40,7 @@ A responsive, browser-based scientific calculator built with HTML, CSS, and Java
 └── README.md
 ```
 
-## Local Installation & Setup
+## Local Installation
 
 This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
 
