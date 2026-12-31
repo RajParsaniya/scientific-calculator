@@ -22,10 +22,10 @@ A responsive, browser-based scientific calculator built with HTML, CSS, and Java
 - Vanilla JavaScript
 - Poppins font styling
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
-scientific-calculator/
+.
 ├── src/
 │   ├── assets/
 │   │   └── icon.svg
@@ -44,7 +44,7 @@ scientific-calculator/
 
 This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
 
-## Available Scripts / Usage
+## Available Scripts
 
 No package scripts, build scripts, test scripts, lint scripts, or GitHub Actions workflows are configured. Use the calculator directly through `index.html`.
 
