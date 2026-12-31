@@ -26,18 +26,18 @@ A responsive, browser-based scientific calculator built with HTML, CSS, and Java
 
 ```text
 scientific-calculator/
-├── index.html
-├── LICENSE
-├── README.md
+├── src/
+│   ├── assets/
+│   │   └── icon.svg
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── jquery.js
 ├── .gitignore
 ├── .prettierrc
-└── src/
-    ├── assets/
-    │   └── icon.svg
-    ├── css/
-    │   └── style.css
-    └── js/
-        └── jquery.js
+├── index.html
+├── LICENSE
+└── README.md
 ```
 
 ## Local Installation & Setup
